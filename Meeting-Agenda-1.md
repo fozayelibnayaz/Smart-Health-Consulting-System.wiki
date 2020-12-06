@@ -1,17 +1,20 @@
-* **Date:** 4 December, 2020
+* **# Date:** 4 December, 2020
 
-* **Location:** Zoom 
+* **# Location:** Zoom 
 
-* **Information Updates/ Reminders:** 
+* **# Information Updates/ Reminders:**
+========================================================== 
 *   The next 4-5 weeks, we are going to work on our project.
 *   Everyone are able to use, Slack, Trello, and GitHub. We are all can access these tools. And we will add and updates our works regular in Slack, Trello 
 *  and GitHub.
 
-* **Decisions Needed:**
+* **# Decisions Needed:**
+=====================================================
 *   Decision about the programming language that we will use in our project.
 *   Decision about the Frameworks (totally depends on the programming language that we use) and we use this in our project. 
 
-* **General Items:**
+* **# General Items:**
+=============================================
 *   Already a Trello Board is created in our team. Actions and other details have posted there. Columns are created and we have joined. 
 *   Already join in Slack that track the time we use. We have some conversation in Slack. We will have to create new channel for our discussion. 
 *   Already have an GitHub account and one of my team member create a repository and invited us. 
