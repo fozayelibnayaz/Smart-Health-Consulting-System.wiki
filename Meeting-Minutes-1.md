@@ -1,15 +1,15 @@
-# **Date:** 4 December, 2020
+ **Date:** 4 December, 2020
 
-# **Location:** Zoom 
+ **Location:** Zoom 
 
-# **Attendees:** Fozayel, Mursalin, Sumaia, Sraboni
-# **Start Time:** 8PM
-# **End Time:** 8:45PM
+ **Attendees:** Fozayel, Mursalin, Sumaia, Sraboni
+ **Start Time:** 8PM
+ **End Time:** 8:45PM
 
-# **Decisions:**
- We select Python Programming Language for our project.
- We selected Django as a Framework. 
+ **Decisions:**
+ * We select Python Programming Language for our project.
+ *  We selected Django as a Framework. 
 
-# **Actions:**
- Research about one or two coding standards.
-  Appear with two documentation tools. 
+ **Actions:**
+ * Research about one or two coding standards.
+ *  Appear with two documentation tools. 
