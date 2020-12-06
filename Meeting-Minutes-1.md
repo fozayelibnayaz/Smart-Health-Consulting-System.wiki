@@ -13,3 +13,19 @@
  **Actions:**
  * Research about one or two coding standards.
  *  Appear with two documentation tools. 
+
+***
+
+
+**Action: Research Coding Standards-** 
+**Allocated team members:** Fozayel, Mursalin
+**Deadline:** 13-12-20
+
+***
+
+
+**Action: Documentation Tools-**
+**Allocated team members:** Sumaia, Sraboni
+**Deadline:** 13-12-20
+
+***
