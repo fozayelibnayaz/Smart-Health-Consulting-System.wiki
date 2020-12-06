@@ -3,7 +3,9 @@
  **Location:** Zoom 
 
  **Attendees:** Fozayel, Mursalin, Sumaia, Sraboni
+
  **Start Time:** 8PM
+
  **End Time:** 8:45PM
 
  **Decisions:**
