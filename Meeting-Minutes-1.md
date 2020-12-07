@@ -9,8 +9,8 @@
  **End Time:** 8:45PM
 
  **Decisions:**
- * We select Python Programming Language for our project.
- *  We selected Django as a Framework. 
+ * We select PHP, mySQL for our project.
+ *  We selected bootstrap as a Framework. 
 
  **Actions:**
  * Research about one or two coding standards.
