@@ -132,8 +132,8 @@ Software Requirements:
 Operating System: Windows 7/8/10  
 Front End: HTML, CSS, JS  
 Back End: My SQL  
-Server Side Language: Python  
-Technology: WAMP Server.  
+Server Side Language: PHP  
+Technology: XAMPP Server.  
 Hardware Requirements:  
 Processor:i3  
 Hard Disk: 80GB  
