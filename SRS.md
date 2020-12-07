@@ -195,7 +195,8 @@ Confirmation:
 a. View the information of doctors.  
 b. Can fixed appointment.  
 2. Failure:  
-a. Typing error. b. Can not make an appointment.  
+a. Typing error.   
+b. Can not make an appointment.  
 ### 3.1.5 Diseases Prediction
 User story:  
 As a registered user, I want to search about my disease so that I can get confirmation about the symptoms
