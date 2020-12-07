@@ -107,7 +107,7 @@ There can be some risks of this SMART HEALTH CONSULTING SYSTEM. For instance,
 * People may not have enough faith on this online based healthcare system.
 * Server can go down at the time of need. 
      
-Troubleshoot:  
+**Troubleshoot:**  
 * In this system there will be a review or feedback portion where people can put there opinion after getting
 the treatment, which will assist other user’s whether they can trust in this website or not.
 * Admin will try to keep everything up to date to provide every user a flawless service.  
