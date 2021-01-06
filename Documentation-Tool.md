@@ -1,4 +1,4 @@
-# # Documentation Tool: phpDox
+## Documentation Tool: phpDox
 phpDox is a documentation generator of our project because we use PHP for our project. The main focus is on moving the generated documentation with additional details like code coverage, complexity information and so on.
 # Click the link and download the phpDox:
 http://phpdox.de/releases/phpdox.phar
