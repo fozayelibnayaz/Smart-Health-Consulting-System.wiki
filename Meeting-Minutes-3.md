@@ -1,4 +1,4 @@
-### Date and Location: 02- jan-2020,
+### Date and Location: 07- jan-2020,
 ***
  
 ### Zoom Attendees: Sumaia, Ayaz, Sraboni, Mursalin
