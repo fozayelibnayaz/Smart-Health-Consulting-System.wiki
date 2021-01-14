@@ -20,7 +20,7 @@ To make sure we have PHPUnit in our project we can use this:
 There are a lot of command-line options to execute a test with customized features, but if you want to customize a lot of default behaviors then adding an XML config file can be helpful.
 ***
 
-### This is a XML file named phpunit.xml in the root directory of the project. Then we should add relevant XML tags to customize the tests.
+### This is example of a XML file named phpunit.xml in the root directory of the project. Then we should add relevant XML tags to customize the tests.
 
 `<?xml version="1.0" encoding="UTF-8"?>
 
